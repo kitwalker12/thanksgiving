@@ -1,0 +1,65 @@
+[
+  {
+    "capability": "code",
+    "source": "Next.js 15 app (board, admin console, hero, marks)",
+    "outcome": "port to TanStack Start",
+    "status": "done",
+    "next_action": "Guest page and host page ported; verified on phone size in preview"
+  },
+  {
+    "capability": "schema",
+    "source": "migrations/001_init.sql (event, items, claims)",
+    "outcome": "migrate to Lovable Cloud",
+    "status": "pending",
+    "next_action": "Enable Lovable Cloud from the main project chat (not available in drafts)"
+  },
+  {
+    "capability": "records",
+    "source": "PGlite in-memory or DATABASE_URL Postgres",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Ask user whether any live data exists to export after preview"
+  },
+  {
+    "capability": "auth identities",
+    "source": "none (guests use a typed name)",
+    "outcome": "none needed",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "authorization",
+    "source": "admin console had no protection",
+    "outcome": "add private host access",
+    "status": "pending",
+    "next_action": "Gate host page/actions server-side once Cloud is enabled (user chose secret link)"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "/api/potluck, /api/items, /api/event, /api/claims",
+    "outcome": "replace with server functions",
+    "status": "pending",
+    "next_action": "Implement after Cloud is enabled"
+  },
+  {
+    "capability": "rate limiting",
+    "source": "in-memory per-IP bucket on guest adds",
+    "outcome": "recreate with Cloud",
+    "status": "pending",
+    "next_action": "Recreate after Cloud is enabled"
+  },
+  {
+    "capability": "secrets",
+    "source": "DATABASE_URL only",
+    "outcome": "not needed with Lovable Cloud",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "verification",
+    "source": "-",
+    "outcome": "-",
+    "status": "pending",
+    "next_action": "Verify claim/add/release flows against Cloud"
+  }
+]
